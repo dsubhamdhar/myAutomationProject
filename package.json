@@ -1,0 +1,21 @@
+{
+  "name": "myautomationproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsubhamdhar/myAutomationProject.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dsubhamdhar/myAutomationProject/issues"
+  },
+  "homepage": "https://github.com/dsubhamdhar/myAutomationProject#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
